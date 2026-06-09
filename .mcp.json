@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "context7": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@upstash/context7-mcp@latest"],
+      "description": "Fetches up-to-date, version-specific library documentation and code examples. Use this instead of training data for any library API questions."
+    }
+  }
+}
